@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main container */
+.container {
+    background: #fff;
+    width: 500px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Input section */
+.top {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#inp {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    outline: none;
+    font-size: 16px;
+}
+
+#inp:focus {
+    border-color: #667eea;
+}
+
+#btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn:hover {
+    background: #5a67d8;
+}
+
+/* Todo list */
+.item {
+    background: #f5f6fa;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.item:hover {
+    background: #e2e8f0;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.left h2 {
+    font-size: 16px;
+}
+
+.left input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+/* Completed todo */
+input[type="checkbox"]:checked + h2 {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Buttons */
+.right button {
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.right button:first-child {
+    background: #f6ad55;
+    color: white;
+}
+
+.right button:first-child:hover {
+    background: #dd6b20;
+}
+
+.right button:last-child {
+    background: #f56565;
+    color: white;
+}
+
+.right button:last-child:hover {
+    background: #c53030;
+}
